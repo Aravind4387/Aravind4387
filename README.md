@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Aravind Polavarapu — Software engineering and applied AI" />
+  
   <p align="center">
   <img src="assets/Aravind Polavarapu_ Neon Developer Haven.png" width="100%" />
   </p>
