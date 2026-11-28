@@ -1,6 +1,8 @@
 <div align="center">
   <img src="./assets/banner.svg" width="100%" alt="Aravind Polavarapu — Software engineering and applied AI" />
-
+  <p align="center">
+  <img src="assets/Aravind Polavarapu_ Neon Developer Haven.png" width="100%" />
+  </p>
   <a href="https://github.com/Aravind4387"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&lines=Software+Engineer;AI+Engineer;Forward+Deployed+Engineering;Building+Agents+%26+Scalable+Systems" alt="Animated engineering roles" /></a>
 
   <img src="https://komarev.com/ghpvc/?username=Aravind4387&style=flat-square&color=0891b2" alt="Profile views" />
