@@ -1,7 +1,7 @@
 <div align="center">
   
   <p align="center">
-  <img src="https://raw.githubusercontent.com/Aravind4387/Aravind4387/main/Neon AI Engineer Portfolio Banner.png" width="100%" />
+  <img src="https://raw.githubusercontent.com/Aravind4387/Aravind4387/main/Neon20%AI20%Engineer20%Portfolio20%Banner.png" width="100%" />
   </p>
   <a href="https://github.com/Aravind4387"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&lines=Software+Engineer;AI+Engineer;Forward+Deployed+Engineering;Building+Agents+%26+Scalable+Systems" alt="Animated engineering roles" /></a>
 
