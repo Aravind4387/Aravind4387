@@ -56,7 +56,7 @@ TraceSight AI explores distributed trace correlation and automated root-cause in
 
 Illustrated concepts for independent portfolio repositories. Roadmap cards are not claims of completed deployments.
 
-<table><tr><td width="50%"><img src="./assets/agents.svg" alt="Enterprise Agentic AI — planned project" /></td><td width="50%"><img src="./assets/documind.svg" alt="DocuMind AI — planned project" /></td></tr><tr><td><img src="./assets/ledgerflow.svg" alt="LedgerFlow — planned project" /></td><td><img src="./assets/sentinelops.svg" alt="SentinelOps AI — planned project" /></td></tr></table>
+<table><tr><td width="50%"><img </td><td width="50%"><img src="./assets/documind.svg" alt="DocuMind AI — planned project" /></td></tr><tr><td><img src="./assets/ledgerflow.svg" alt="LedgerFlow — planned project" /></td><td><img src="./assets/sentinelops.svg" alt="SentinelOps AI — planned project" /></td></tr></table>
 
 [Explore my public repositories →](https://github.com/Aravind4387?tab=repositories)
 
